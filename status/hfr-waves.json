@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "product": "hfr-waves",
+ "title": "Waves at the MARACOOS HF radar network's sites, the past 24 hours (Rutgers University)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T17:28:32Z",
+ "updated": "2026-12-05T17:28:32Z",
+ "hour": "2026-12-05T15:00:00Z",
+ "modelRun": null,
+ "source": null,
+ "hours": [
+  "2026-12-05T15:00:00Z"
+ ],
+ "files": {
+  "hfr-waves.json": {
+   "bytes": 19245,
+   "sha256": "a0cf3c0e62215e275e4be5a19cda42db24c122f2d5612ce9b8fa8a8f651f7e6a"
+  }
+ },
+ "health": {
+  "hfr-waves": {
+   "root": "hfr-waves.json",
+   "servers": [
+    {
+     "name": "MARACOOS HF radar network, Rutgers University",
+     "state": "ok",
+     "asked": 13,
+     "unanswered": 0,
+     "kept": 0,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}
