@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "product": "hfr-sites",
+ "title": "The MARACOOS HF radar network's stations: each antenna's place and its newest radial file (U.S. IOOS HFRNet)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T12:37:22Z",
+ "updated": "2026-12-12T12:37:22Z",
+ "hour": "2026-12-12T12:37:14Z",
+ "modelRun": null,
+ "source": null,
+ "hours": [
+  "2026-12-12T12:37:14Z"
+ ],
+ "files": {
+  "hfr-sites.json": {
+   "bytes": 4462,
+   "sha256": "e98627402cbcc9a49465643a0fe12d08445b8120af978ae26093cd0fa56a3cf8"
+  }
+ },
+ "health": {
+  "hfr-sites": {
+   "root": "hfr-sites.json",
+   "servers": [
+    {
+     "name": "U.S. Integrated Ocean Observing System (IOOS) High Frequency Radar Network (HFRNet)",
+     "state": "ok",
+     "asked": 40,
+     "unanswered": 2,
+     "failedRuns": 0
+    }
+   ]
+  }
+ }
+}
