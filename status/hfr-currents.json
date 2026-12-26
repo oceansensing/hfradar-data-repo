@@ -1,0 +1,235 @@
+{
+ "schema": 1,
+ "product": "hfr-currents",
+ "title": "Surface currents, the MARACOOS HF radar network, hourly at 6, 2 and 1 km, the past 24 hours (Rutgers University)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T23:28:26Z",
+ "began": "2026-12-26T23:28:17Z",
+ "updated": "2026-12-26T23:28:26Z",
+ "hour": "2026-12-26T20:00:00Z",
+ "modelRun": null,
+ "source": "MARACOOS HF radar network, Rutgers University",
+ "hours": [
+  "2026-12-26T20:00:00Z"
+ ],
+ "files": {
+  "cur-hfr-maracoos-1km.json": {
+   "bytes": 2798967
+  },
+  "cur-hfr-maracoos-1km.v20261225T2100Z.json": {
+   "bytes": 2799277
+  },
+  "cur-hfr-maracoos-1km.v20261225T2200Z.json": {
+   "bytes": 2799121
+  },
+  "cur-hfr-maracoos-1km.v20261225T2300Z.json": {
+   "bytes": 2798344
+  },
+  "cur-hfr-maracoos-1km.v20261226T0000Z.json": {
+   "bytes": 2797309
+  },
+  "cur-hfr-maracoos-1km.v20261226T0100Z.json": {
+   "bytes": 2798055
+  },
+  "cur-hfr-maracoos-1km.v20261226T0200Z.json": {
+   "bytes": 2798387
+  },
+  "cur-hfr-maracoos-1km.v20261226T0300Z.json": {
+   "bytes": 2797949
+  },
+  "cur-hfr-maracoos-1km.v20261226T0400Z.json": {
+   "bytes": 2797365
+  },
+  "cur-hfr-maracoos-1km.v20261226T0500Z.json": {
+   "bytes": 2797546
+  },
+  "cur-hfr-maracoos-1km.v20261226T0600Z.json": {
+   "bytes": 2798547
+  },
+  "cur-hfr-maracoos-1km.v20261226T0700Z.json": {
+   "bytes": 2798833
+  },
+  "cur-hfr-maracoos-1km.v20261226T0800Z.json": {
+   "bytes": 2799322
+  },
+  "cur-hfr-maracoos-1km.v20261226T0900Z.json": {
+   "bytes": 2799123
+  },
+  "cur-hfr-maracoos-1km.v20261226T1000Z.json": {
+   "bytes": 2798885
+  },
+  "cur-hfr-maracoos-1km.v20261226T1100Z.json": {
+   "bytes": 2798237
+  },
+  "cur-hfr-maracoos-1km.v20261226T1200Z.json": {
+   "bytes": 2798281
+  },
+  "cur-hfr-maracoos-1km.v20261226T1300Z.json": {
+   "bytes": 2798168
+  },
+  "cur-hfr-maracoos-1km.v20261226T1400Z.json": {
+   "bytes": 2798590
+  },
+  "cur-hfr-maracoos-1km.v20261226T1500Z.json": {
+   "bytes": 2798281
+  },
+  "cur-hfr-maracoos-1km.v20261226T1600Z.json": {
+   "bytes": 2798284
+  },
+  "cur-hfr-maracoos-1km.v20261226T1700Z.json": {
+   "bytes": 2796828
+  },
+  "cur-hfr-maracoos-1km.v20261226T1800Z.json": {
+   "bytes": 2797222
+  },
+  "cur-hfr-maracoos-1km.v20261226T1900Z.json": {
+   "bytes": 2797862
+  },
+  "cur-hfr-maracoos-2km.json": {
+   "bytes": 109469
+  },
+  "cur-hfr-maracoos-2km.v20261225T2100Z.json": {
+   "bytes": 110429
+  },
+  "cur-hfr-maracoos-2km.v20261225T2200Z.json": {
+   "bytes": 110055
+  },
+  "cur-hfr-maracoos-2km.v20261225T2300Z.json": {
+   "bytes": 109203
+  },
+  "cur-hfr-maracoos-2km.v20261226T0000Z.json": {
+   "bytes": 109208
+  },
+  "cur-hfr-maracoos-2km.v20261226T0100Z.json": {
+   "bytes": 109097
+  },
+  "cur-hfr-maracoos-2km.v20261226T0200Z.json": {
+   "bytes": 109480
+  },
+  "cur-hfr-maracoos-2km.v20261226T0300Z.json": {
+   "bytes": 108936
+  },
+  "cur-hfr-maracoos-2km.v20261226T0400Z.json": {
+   "bytes": 108868
+  },
+  "cur-hfr-maracoos-2km.v20261226T0500Z.json": {
+   "bytes": 109135
+  },
+  "cur-hfr-maracoos-2km.v20261226T0600Z.json": {
+   "bytes": 109506
+  },
+  "cur-hfr-maracoos-2km.v20261226T0700Z.json": {
+   "bytes": 109274
+  },
+  "cur-hfr-maracoos-2km.v20261226T0800Z.json": {
+   "bytes": 108832
+  },
+  "cur-hfr-maracoos-2km.v20261226T0900Z.json": {
+   "bytes": 108642
+  },
+  "cur-hfr-maracoos-2km.v20261226T1000Z.json": {
+   "bytes": 108385
+  },
+  "cur-hfr-maracoos-2km.v20261226T1100Z.json": {
+   "bytes": 108461
+  },
+  "cur-hfr-maracoos-2km.v20261226T1200Z.json": {
+   "bytes": 108717
+  },
+  "cur-hfr-maracoos-2km.v20261226T1300Z.json": {
+   "bytes": 108858
+  },
+  "cur-hfr-maracoos-2km.v20261226T1400Z.json": {
+   "bytes": 109076
+  },
+  "cur-hfr-maracoos-2km.v20261226T1500Z.json": {
+   "bytes": 109544
+  },
+  "cur-hfr-maracoos-2km.v20261226T1600Z.json": {
+   "bytes": 109069
+  },
+  "cur-hfr-maracoos-2km.v20261226T1700Z.json": {
+   "bytes": 109492
+  },
+  "cur-hfr-maracoos-2km.v20261226T1800Z.json": {
+   "bytes": 110563
+  },
+  "cur-hfr-maracoos-2km.v20261226T1900Z.json": {
+   "bytes": 110279
+  },
+  "cur-hfr-maracoos.json": {
+   "bytes": 357166,
+   "sha256": "1fa29cb5405f4fb6a67f71bf71194df26d50680080b069261533b267add3d845"
+  },
+  "cur-hfr-maracoos.v20261225T2100Z.json": {
+   "bytes": 352395
+  },
+  "cur-hfr-maracoos.v20261225T2200Z.json": {
+   "bytes": 353764
+  },
+  "cur-hfr-maracoos.v20261225T2300Z.json": {
+   "bytes": 355544
+  },
+  "cur-hfr-maracoos.v20261226T0000Z.json": {
+   "bytes": 355370
+  },
+  "cur-hfr-maracoos.v20261226T0100Z.json": {
+   "bytes": 353042
+  },
+  "cur-hfr-maracoos.v20261226T0200Z.json": {
+   "bytes": 351659
+  },
+  "cur-hfr-maracoos.v20261226T0300Z.json": {
+   "bytes": 351420
+  },
+  "cur-hfr-maracoos.v20261226T0400Z.json": {
+   "bytes": 352090
+  },
+  "cur-hfr-maracoos.v20261226T0500Z.json": {
+   "bytes": 352612
+  },
+  "cur-hfr-maracoos.v20261226T0600Z.json": {
+   "bytes": 353323
+  },
+  "cur-hfr-maracoos.v20261226T0700Z.json": {
+   "bytes": 353743
+  },
+  "cur-hfr-maracoos.v20261226T0800Z.json": {
+   "bytes": 353646
+  },
+  "cur-hfr-maracoos.v20261226T0900Z.json": {
+   "bytes": 352864
+  },
+  "cur-hfr-maracoos.v20261226T1000Z.json": {
+   "bytes": 352049
+  },
+  "cur-hfr-maracoos.v20261226T1100Z.json": {
+   "bytes": 351979
+  },
+  "cur-hfr-maracoos.v20261226T1200Z.json": {
+   "bytes": 352363
+  },
+  "cur-hfr-maracoos.v20261226T1300Z.json": {
+   "bytes": 353095
+  },
+  "cur-hfr-maracoos.v20261226T1400Z.json": {
+   "bytes": 352334
+  },
+  "cur-hfr-maracoos.v20261226T1500Z.json": {
+   "bytes": 352321
+  },
+  "cur-hfr-maracoos.v20261226T1600Z.json": {
+   "bytes": 351210
+  },
+  "cur-hfr-maracoos.v20261226T1700Z.json": {
+   "bytes": 350419
+  },
+  "cur-hfr-maracoos.v20261226T1800Z.json": {
+   "bytes": 350957
+  },
+  "cur-hfr-maracoos.v20261226T1900Z.json": {
+   "bytes": 350927
+  }
+ }
+}
