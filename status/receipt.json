@@ -1,0 +1,18 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T12:31:06Z",
+ "mode": "full",
+ "fates": {
+  "hfr-currents": "fresh",
+  "hfr-waves": "fresh",
+  "hfr-sites": "fresh",
+  "hfr-waves-past": "fresh"
+ },
+ "reasons": {},
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {}
+}
